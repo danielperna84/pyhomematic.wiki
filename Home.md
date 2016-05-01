@@ -1,5 +1,7 @@
 # Introduction
-pyhomematic aims to provide easy interaction with Homematic devices within Python 3 applications. It is both possible to control Devices like switches, as well as receive events sent from sensors.
+pyhomematic is a Python 3 module that aims to provide easy interaction with Homematic devices. It is both possible to control Devices like switches, as well as receive events sent from sensors.  
+It is **NOT** designed to replace your Homematic infrastructure and does **NOT** provide any fancy UI. It is only a library which enables you to build you own applications. These applications have to implement logic, eventhandling (you can use callback functions), and whatever you need.  
+Development has started to provide Homematic-integration for [Home-Assistant](https://home-assistant.io) initially. But feel free to use it however you like.
 
 ### How it works
 In a basic setup, Homematic users use a CCU. A central device which communicates with paired sensors, switches etc.. Alternatives are available, where the basic functionality of the CCU is reproduced, such as [Homegear](https://github.com/Homegear/Homegear). pyhomematic supports both the use of the official CCU and Homegear. Other solutions exposing similar services may work as well.

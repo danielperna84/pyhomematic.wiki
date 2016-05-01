@@ -32,11 +32,11 @@ You can enable or disable automatic starting of the XML-RPC server pyhomematic p
 
 **eventcallback**  
 _Default:_ False  
-To react on events the CCU transmits to pyhomematic, you can provide a callback function which will be executed on **every** event. Its signature should be `def func(interface_id, address, value_key, value)`. Please note, that it is also possible to add callback functions for specific devices. This can be seen in example.py.
+To react on events the CCU transmits to pyhomematic, you can provide a callback function which will be executed on **every** event. Its signature should be `def func(interface_id, address, value_key, value)`. Please note, that it is also possible to add callback functions for specific devices. This can be seen in [example.py](https://github.com/danielperna84/pyhomematic/blob/master/example.py).
 
 **systemcallback**  
 _Default:_ False  
-The CCU makes certain XML-RPC requests to pyhomematic to notify about certain conditions (paired device removed etc.). If you need to react on such events, you can pass a callback funtion to accomplish this. See example.py or the usage section for an example on this. The signature of the callback should be `def func(funcname, *args)`.  
+The CCU makes certain XML-RPC requests to pyhomematic to notify about certain conditions (paired device removed etc.). If you need to react on such events, you can pass a callback funtion to accomplish this. See [example.py](https://github.com/danielperna84/pyhomematic/blob/master/example.py) or the usage section for an example on this. The signature of the callback should be `def func(funcname, *args)`.  
 The following systemcallbacks are currently implemented:  
 * **createDeviceObjects**
 * **error** (positional arguments: interface_id, errorcode, msg)

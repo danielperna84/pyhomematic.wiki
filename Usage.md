@@ -1,6 +1,6 @@
 ### Usage
 
-**example.py** (uses pyhomematic 0.0.9!)
+**example.py** (uses pyhomematic 0.0.9)
 ```python
 #!/usr/bin/python3
 import time, sys

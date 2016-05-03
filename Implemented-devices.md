@@ -57,7 +57,7 @@ __Device IDs:__ HM-CC-RT-DN, HM-CC-RT-DN-BOM
 * boostmode() (read/write)
 * battery_state (read)
 
-## Thermostat (HMMAXThermostat)
+## MAX! Thermostat (HMMAXThermostat)
 __Device IDs:__ BC-RT-TRX-CyG, BC-RT-TRX-CyG-2, BC-RT-TRX-CyG-3, BC-RT-TRX-CyG-4
 ### Properties / Methods
 * actual_temperature (read) [float()]

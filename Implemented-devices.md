@@ -3,13 +3,13 @@ In general, all devices paired to the CCU will be resolved to instances of the _
 
 ## HMDevice
 ### Properties
-* ADDRESS (read)
-* PARENT (read)
-* TYPE (read)
-* PARAMSETS (read)
-* RSSI_DEVICE (read)
-* NAME (read/write)
-* UNREACH (read)
+* ADDRESS (read) [str()]
+* PARENT (read) [str()]
+* TYPE (read) [str()]
+* PARAMSETS (read) [list()]
+* RSSI_DEVICE (read) [int()]
+* NAME (read/write) [str()]
+* UNREACH (read) [bool()]
 
 ### Methods
  
@@ -43,3 +43,47 @@ Signature for callback-functions: foo(address, interface_id, key, value).
 
 The following devices have been implemented to provide easier usability. This list may grow as contributers implement devices they are able to test. Please note, that there are devices from different manufacturers with different IDs, but are 100% compatible. We will list all IDs we know for implemented devices, but don't guarantee any completeness.  
 We will also implement devices we don't own by specification. In that case they may not work as planned. If you encounter a failed implementation, please create an Issue, or better: fix it and create a pull request so we can merge it into the project.
+
+## Thermostat (HMThermostat)
+__Device IDs:__ HM-CC-RT-DN, HM-CC-RT-DN-BOM
+### Properties
+* actual_temperature (read) [float()]
+* set_temperature (read/write) [float()]
+* turnoff() (write)
+* mode (read/write) ['AUTO_MODE', 'MANU_MODE', 'PARTY_MODE', 'BOOST_MODE']
+* automode (read/write)
+* manumode (read/write)
+* partymode (read/write)
+* boostmode (read/write)
+* battery_state (read)
+
+## Thermostat (HMMAXThermostat)
+__Device IDs:__ BC-RT-TRX-CyG, BC-RT-TRX-CyG-2, BC-RT-TRX-CyG-3, BC-RT-TRX-CyG-4
+### Properties
+* actual_temperature (read) [float()]
+* set_temperature (read/write) [float()]
+* turnoff() (write)
+* mode (read/write) ['AUTO_MODE', 'MANU_MODE', 'PARTY_MODE', 'BOOST_MODE']
+* automode (read/write)
+* manumode (read/write)
+* partymode (read/write)
+* boostmode (read/write)
+* battery_state (read)
+
+## Open/Closed sensor (HMDoorContact)
+__Device IDs:__ HM-Sec-SC, HM-Sec-SC-2, ZEL STG RM FFK
+### Properties
+* sabotage (read) [bool()]
+* low_batt (read) [bool()]
+* is_open (read) [bool()]
+* is_closed (read) [bool()]
+* state (read) ["closed" || "open"]
+
+## Switch (HMSwitch)
+__Device IDs:__ HM-LC-Sw1-Pl, HM-LC-Sw1-Pl-2, HM-LC-Sw1-SM, HM-LC-Sw2-SM, HM-LC-Sw4-SM, HM-LC-Sw4-PCB, HM-LC-Sw4-WM, HM-LC-Sw1-FM, 263 130, HM-LC-Sw2-FM, HM-LC-Sw1-PB-FM, HM-LC-Sw2-PB-FM, HM-LC-Sw4-DR, HM-LC-Sw2-DR, ZEL STG RM FZS, ZEL STG RM FZS-2, HM-LC-SwX
+### Properties
+* is_on (read) [bool()]
+* is_off (read) [bool()]
+* state (read,write) [bool()]
+* on (write)
+* off (write)

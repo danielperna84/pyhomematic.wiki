@@ -46,28 +46,28 @@ We will also implement devices we don't own by specification. In that case they 
 
 ## Thermostat (HMThermostat)
 __Device IDs:__ HM-CC-RT-DN, HM-CC-RT-DN-BOM
-### Properties
+### Properties / Methods
 * actual_temperature (read) [float()]
 * set_temperature (read/write) [float()]
 * turnoff() (write)
 * mode (read/write) ['AUTO_MODE', 'MANU_MODE', 'PARTY_MODE', 'BOOST_MODE']
-* automode (read/write)
-* manumode (read/write)
-* partymode (read/write)
-* boostmode (read/write)
+* automode() (read/write)
+* manumode() (read/write)
+* partymode() (read/write)
+* boostmode() (read/write)
 * battery_state (read)
 
 ## Thermostat (HMMAXThermostat)
 __Device IDs:__ BC-RT-TRX-CyG, BC-RT-TRX-CyG-2, BC-RT-TRX-CyG-3, BC-RT-TRX-CyG-4
-### Properties
+### Properties / Methods
 * actual_temperature (read) [float()]
 * set_temperature (read/write) [float()]
 * turnoff() (write)
 * mode (read/write) ['AUTO_MODE', 'MANU_MODE', 'PARTY_MODE', 'BOOST_MODE']
-* automode (read/write)
-* manumode (read/write)
-* partymode (read/write)
-* boostmode (read/write)
+* automode() (read/write)
+* manumode() (read/write)
+* partymode() (read/write)
+* boostmode() (read/write)
 * battery_state (read)
 
 ## Open/Closed sensor (HMDoorContact)
@@ -81,24 +81,24 @@ __Device IDs:__ HM-Sec-SC, HM-Sec-SC-2, ZEL STG RM FFK
 
 ## Switch (HMSwitch)
 __Device IDs:__ HM-LC-Sw1-Pl, HM-LC-Sw1-Pl-2, HM-LC-Sw1-SM, HM-LC-Sw2-SM, HM-LC-Sw4-SM, HM-LC-Sw4-PCB, HM-LC-Sw4-WM, HM-LC-Sw1-FM, 263 130, HM-LC-Sw2-FM, HM-LC-Sw1-PB-FM, HM-LC-Sw2-PB-FM, HM-LC-Sw4-DR, HM-LC-Sw2-DR, ZEL STG RM FZS, ZEL STG RM FZS-2, HM-LC-SwX
-### Properties
+### Properties / Methods
 * is_on (read) [bool()]
 * is_off (read) [bool()]
 * state (read,write) [bool()]
-* on (write)
-* off (write)
+* on() (write)
+* off() (write)
 
 ## Dimmer (HMDimmer)
 __Device IDs:__ HM-LC-Dim1L-Pl, HM-LC-Dim1L-CV, HM-LC-Dim1L-Pl-3, HM-LC-Dim1L-CV-2
-### Properties
+### Properties / Methods
 * level (read/write) [float()]
-* on (write)
-* off (write)
+* on() (write)
+* off() (write)
 
 ## Rollershutter (HMRollerShutter)
 __Device IDs:__ HM-LC-Bl1-SM, HM-LC-Bl1-FM, HM-LC-Bl1-PB-FM, ZEL STG RM FEP 230V, 263 146, HM-LC-BlX
-### Properties
+### Properties / Methods
 * level (read/write) [float()]
-* move_up (write)
-* move_down (write)
-* stop (write)
+* move_up() (write)
+* move_down() (write)
+* stop() (write)

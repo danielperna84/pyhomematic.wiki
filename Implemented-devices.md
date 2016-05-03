@@ -87,3 +87,18 @@ __Device IDs:__ HM-LC-Sw1-Pl, HM-LC-Sw1-Pl-2, HM-LC-Sw1-SM, HM-LC-Sw2-SM, HM-LC-
 * state (read,write) [bool()]
 * on (write)
 * off (write)
+
+## Dimmer (HMDimmer)
+__Device IDs:__ HM-LC-Dim1L-Pl, HM-LC-Dim1L-CV, HM-LC-Dim1L-Pl-3, HM-LC-Dim1L-CV-2
+### Properties
+* level (read/write) [float()]
+* on (write)
+* off (write)
+
+## Rollershutter (HMRollerShutter)
+__Device IDs:__ HM-LC-Bl1-SM, HM-LC-Bl1-FM, HM-LC-Bl1-PB-FM, ZEL STG RM FEP 230V, 263 146, HM-LC-BlX
+### Properties
+* level (read/write) [float()]
+* move_up (write)
+* move_down (write)
+* stop (write)

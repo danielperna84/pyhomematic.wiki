@@ -102,3 +102,4 @@ __Device IDs:__ HM-LC-Bl1-SM, HM-LC-Bl1-FM, HM-LC-Bl1-PB-FM, ZEL STG RM FEP 230V
 * move_up() (write)
 * move_down() (write)
 * stop() (write)
+* working (read)

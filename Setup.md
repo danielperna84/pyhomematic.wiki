@@ -50,3 +50,7 @@ The following systemcallbacks are currently implemented:
 **resolvenames**  
 _Default:_ False  
 When using a CCU, you can install a XML-API Plug-In. It enables you to assign names to devices. These can be resolved by pyhomematic by setting this option to True.
+
+**resolveparamsets**  
+_Default:_ False  
+Whether or not to pull devices paramsets while initializing. Enabeling it allows you to parse the paramsets and do some magic with the data.

@@ -49,7 +49,12 @@ The following systemcallbacks are currently implemented:
 
 **resolvenames**  
 _Default:_ False  
-When using a CCU, you can install a XML-API Plug-In. It enables you to assign names to devices. These can be resolved by pyhomematic by setting this option to True.
+When using a CCU, you can install a XML-API Plug-In. It enables you to assign names to devices. These can be resolved by pyhomematic by setting this option to True.  
+Alternatively you can assign names using the HM-Konfigurator software, which saves the name in the devices metadata. These will be resolved as well.  
+The order is:  
+1. Assign device ID (this is always done)  
+2. Get name from metadata if available  
+3. Get name from XML-API if available  
 
 **resolveparamsets**  
 _Default:_ False  

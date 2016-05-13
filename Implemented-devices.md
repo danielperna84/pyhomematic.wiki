@@ -88,6 +88,17 @@ __Device IDs:__ HM-LC-Sw1-Pl, HM-LC-Sw1-Pl-2, HM-LC-Sw1-SM, HM-LC-Sw2-SM, HM-LC-
 * on() (write)
 * off() (write)
 
+## Powermeter-Switch (HMSwitch, HMPowermeter)
+__Device IDs:__ HM-ES-PMSw1-Pl, HM-ES-PMSw1-Pl-DN-R1, HM-ES-PMSw1-Pl-DN-R2, HM-ES-PMSw1-Pl-DN-R3, HM-ES-PMSw1-Pl-DN-R4, HM-ES-PMSw1-Pl-DN-R5, HM-ES-PMSw1-DR, HM-ES-PMSw1-SM, HM-ES-PMSwX  
+### Properties / Methods (excluding the ones inherited from HMSwitch)
+* boot() (read) [bool()]  
+* current (read) [float()]  
+* energy_counter (read) [float()]  
+* frequency (read) [float()]  
+* power (read) [float()]  
+* set_ontime() (write) [float()]  
+* voltage (read) [float()]  
+
 ## Dimmer (HMDimmer)
 __Device IDs:__ HM-LC-Dim1L-Pl, HM-LC-Dim1L-CV, HM-LC-Dim1L-Pl-3, HM-LC-Dim1L-CV-2
 ### Properties / Methods

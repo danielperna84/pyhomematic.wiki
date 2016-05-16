@@ -44,7 +44,7 @@ Signature for callback-functions: foo(address, interface_id, key, value).
 The following devices have been implemented to provide easier usability. This list may grow as contributers implement devices they are able to test. Please note, that there are devices from different manufacturers with different IDs, but are 100% compatible. We will list all IDs we know for implemented devices, but don't guarantee any completeness.  
 We will also implement devices we don't own by specification. In that case they may not work as planned. If you encounter a failed implementation, please create an Issue, or better: fix it and create a pull request so we can merge it into the project.
 
-## Thermostat (HMThermostat)
+## Thermostat (Thermostat)
 __Device IDs:__ HM-CC-RT-DN, HM-CC-RT-DN-BOM
 ### Properties / Methods
 * actual_temperature (read) [float()]
@@ -57,7 +57,7 @@ __Device IDs:__ HM-CC-RT-DN, HM-CC-RT-DN-BOM
 * boostmode() (read/write)
 * battery_state (read)
 
-## MAX! Thermostat (HMMAXThermostat)
+## MAX! Thermostat (MAXThermostat)
 __Device IDs:__ BC-RT-TRX-CyG, BC-RT-TRX-CyG-2, BC-RT-TRX-CyG-3, BC-RT-TRX-CyG-4
 ### Properties / Methods
 * actual_temperature (read) [float()]
@@ -70,7 +70,7 @@ __Device IDs:__ BC-RT-TRX-CyG, BC-RT-TRX-CyG-2, BC-RT-TRX-CyG-3, BC-RT-TRX-CyG-4
 * boostmode() (read/write)
 * battery_state (read)
 
-## Open/Closed sensor (HMDoorContact)
+## Open/Closed sensor (ShutterContact)
 __Device IDs:__ HM-Sec-SC, HM-Sec-SC-2, ZEL STG RM FFK
 ### Properties
 * sabotage (read) [bool()]
@@ -79,7 +79,7 @@ __Device IDs:__ HM-Sec-SC, HM-Sec-SC-2, ZEL STG RM FFK
 * is_closed (read) [bool()]
 * state (read) ["closed" || "open"]
 
-## Switch (HMSwitch)
+## Switch (Switch)
 __Device IDs:__ HM-LC-Sw1-Pl, HM-LC-Sw1-Pl-2, HM-LC-Sw1-SM, HM-LC-Sw2-SM, HM-LC-Sw4-SM, HM-LC-Sw4-PCB, HM-LC-Sw4-WM, HM-LC-Sw1-FM, 263 130, HM-LC-Sw2-FM, HM-LC-Sw1-PB-FM, HM-LC-Sw2-PB-FM, HM-LC-Sw4-DR, HM-LC-Sw2-DR, ZEL STG RM FZS, ZEL STG RM FZS-2, HM-LC-SwX
 ### Properties / Methods
 * is_on (read) [bool()]
@@ -88,7 +88,7 @@ __Device IDs:__ HM-LC-Sw1-Pl, HM-LC-Sw1-Pl-2, HM-LC-Sw1-SM, HM-LC-Sw2-SM, HM-LC-
 * on() (write)
 * off() (write)
 
-## Powermeter-Switch (HMSwitch, HMPowermeter)
+## Powermeter-Switch (Switch, SwitchPowermeter)
 __Device IDs:__ HM-ES-PMSw1-Pl, HM-ES-PMSw1-Pl-DN-R1, HM-ES-PMSw1-Pl-DN-R2, HM-ES-PMSw1-Pl-DN-R3, HM-ES-PMSw1-Pl-DN-R4, HM-ES-PMSw1-Pl-DN-R5, HM-ES-PMSw1-DR, HM-ES-PMSw1-SM, HM-ES-PMSwX  
 ### Properties / Methods (excluding the ones inherited from HMSwitch)
 * boot() (read) [bool()]  
@@ -99,14 +99,14 @@ __Device IDs:__ HM-ES-PMSw1-Pl, HM-ES-PMSw1-Pl-DN-R1, HM-ES-PMSw1-Pl-DN-R2, HM-E
 * set_ontime() (write) [float()]  
 * voltage (read) [float()]  
 
-## Dimmer (HMDimmer)
+## Dimmer (Dimmer)
 __Device IDs:__ HM-LC-Dim1L-Pl, HM-LC-Dim1L-CV, HM-LC-Dim1L-Pl-3, HM-LC-Dim1L-CV-2
 ### Properties / Methods
 * level (read/write) [float()]
 * on() (write)
 * off() (write)
 
-## Rollershutter (HMRollerShutter)
+## Rollershutter (Blind)
 __Device IDs:__ HM-LC-Bl1-SM, HM-LC-Bl1-FM, HM-LC-Bl1-PB-FM, ZEL STG RM FEP 230V, 263 146, HM-LC-BlX
 ### Properties / Methods
 * level (read/write) [float()]

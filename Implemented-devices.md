@@ -1,5 +1,5 @@
 # Device support
-In general, all devices paired to the CCU will be resolved to instances of the _devices.HMDevice-Class. This class may be subclassed to add further device-specific functionality to the device object.
+In general, all devices paired to the CCU will be resolved to instances of the devicetypes.generic.HMDevice-Class. This class may be subclassed to add further device-specific functionality to the device object.
 
 ## HMDevice
 ### Properties

@@ -49,13 +49,21 @@ The following systemcallbacks are currently implemented:
 
 **resolvenames**  
 _Default:_ False  
-When using a CCU, you can install a XML-API Plug-In. It enables you to assign names to devices. These can be resolved by pyhomematic by setting this option to True.  
-Alternatively you can assign names using the HM-Konfigurator software, which saves the name in the devices metadata. These will be resolved as well.  
-The order is:  
-1. Assign device ID (this is always done)  
-2. Get name from metadata if available  
-3. Get name from XML-API if available  
+When using a CCU, you can install a XML-API Plug-In. It enables you to assign names to devices. These can be resolved by pyhomematic by setting this option to ```xml```.  
+Alternatively you can assign names using the HM-Konfigurator software, which saves the name in the devices metadata. These will be resolved as well. Finally, when providing credentials (see options below), names can be resolved from the CCU via JSON-RPC.
+Valid values for this parameter are:
+* ```metadata```
+* ```xml```
+* ```json```
+
+**rpcusername**  
+_Default:_ Admin  
+Username used to authenticate against the JSON-RPC of the CCU.
+
+**rpcpassword**  
+_Default:_ ''  
+Password used to authenticate against the JSON-RPC of the CCU.
 
 **resolveparamsets**  
 _Default:_ False  
-Whether or not to pull devices paramsets while initializing. Enabeling it allows you to parse the paramsets and do some magic with the data.
+Whether or not to pull devices paramsets while initializing. Enabeling it allows you to parse the paramsets and do some magic with the data. Startup performance will be affected by this dramatically.

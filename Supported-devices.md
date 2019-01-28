@@ -1,4 +1,4 @@
-# Supported devices (2018-12-23)
+# Supported devices (2019-01-28)
 263 130
 
 263 131

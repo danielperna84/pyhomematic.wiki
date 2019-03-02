@@ -1,4 +1,4 @@
-# Supported devices (2019-01-28)
+# Supported devices (2019-03-02)
 263 130
 
 263 131
@@ -368,6 +368,8 @@ HM-Sec-SD-2
 HM-Sec-SD-2-Generic
 
 HM-Sec-SD-Generic
+
+HM-Sec-SFA-SM
 
 HM-Sec-Sir-WM
 
